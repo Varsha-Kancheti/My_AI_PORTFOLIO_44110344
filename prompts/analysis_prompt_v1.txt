@@ -1,0 +1,1 @@
+Explain the provided household energy usage in plain language and suggest five ways to save electricity. Return JSON with a summary and a list of tips. Never calculate bills or money.
