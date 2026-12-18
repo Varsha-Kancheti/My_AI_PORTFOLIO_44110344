@@ -10,6 +10,6 @@
 
 **GitHub Repository:** https://github.com/Varsha-Kancheti/My_AI_PORTFOLIO_44110344
 
-**Live Application:**(https://myaiportfolio44110344-gpuhphw2dvdajowy8ihg7f.streamlit.app/)
+**Live Application:**https://myaiportfolio44110344-gpuhphw2dvdajowy8ihg7f.streamlit.app/
 
 **Technologies Used:** Python, Streamlit, Pandas, Altair and Groq API.
